@@ -1,6 +1,5 @@
 import type { AdminPublicStatus, AdminSession } from "./types";
-const API = "/api";
-const TOKEN_KEY = "glt_token";
+const API = (import.meta.env.VITE_API_URL || "") + "/api";const TOKEN_KEY = "glt_token";
 
 let token: string | null = localStorage.getItem(TOKEN_KEY);
 
